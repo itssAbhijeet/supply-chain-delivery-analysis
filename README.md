@@ -32,6 +32,8 @@ Why are orders arriving late, and how much business does it affect?
 ## Data model
 A star schema with one `Sales` fact table linked to `Dates`, `Products` and `Shipping` dimension tables.
 
+![Data model](model.png)
+
 ## Approach
 1. **Python:** checked quality, removed personal customer details and unused columns, created `delay_days`.
 2. **MySQL:** late rate by shipping mode, revenue by delivery status, and monthly trend using a CTE and window functions.
